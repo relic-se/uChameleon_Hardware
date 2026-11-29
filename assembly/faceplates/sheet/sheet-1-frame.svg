@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Step 1: cut the blank out of the sheet (keep the ring in place) -->
+<svg version="1.1" width="304.8mm" height="304.8mm" viewBox="0 0 1152.00000 1152.00000"
+   xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <g inkscape:groupmode="layer" inkscape:label="cut-frame">
+    <path style="fill:none;stroke:#ff0000;stroke-width:0.3780" d="M 27.9685,27.9685 L 553.3228,27.9685 L 553.3228,43.0866 L 598.6772,43.0866 L 598.6772,27.9685 L 1124.0315,27.9685 L 1124.0315,1124.0315 L 27.9685,1124.0315 Z" />
+  </g>
+</svg>
