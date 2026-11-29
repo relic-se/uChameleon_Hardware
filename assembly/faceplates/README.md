@@ -9,21 +9,21 @@ One faceplate per program in [uChameleon_CircuitPython](https://github.com/relic
 | `faceplate-cut-outer.svg`, `faceplate-cut-inner.svg` | Cut lines for the faceplate outline and the control holes |
 | `faceplate-template.svg`, `faceplate-default.svg` | Blank template and generic control labels |
 
-## Generating faceplates
+## Making a faceplate
 
-`generate_faceplates.py` writes both SVGs for chorus, filter, flanger, multi, phaser, reverb, sampler, stutter, synth, tremolo and vibrato. Each program's labels, switch tables and title art are set in the `P` table near the middle of the script. The distortion, echo and pitch shift faceplates were drawn by hand in Inkscape and are not generated.
+Draw `faceplate-<program>.svg` by hand in Inkscape, starting from `faceplate-template.svg`. Keep the template layer (enclosure outline, cut line and holes) in place, and use Montserrat Bold, ExtraBold or ExtraBold Italic for text. Any stroke other than a rectangle's has to be turned into a path first (Path > Stroke to Path).
+
+Then build the fill file with `generate_fills.py`. It reads each faceplate, drops the template, outlines the text, applies every transform and writes `faceplate-fill-<program>.svg` as a single filled path. Template pieces are recognised by their `outline`, `cut-outer` or `holes` label, by being partly transparent, or by matching the template's enclosure outline. Don't edit the fill files by hand; they are overwritten.
 
 Requirements:
 
 - Python 3 with [fontTools](https://github.com/fonttools/fonttools) (`pip install fonttools`)
-- The static `Montserrat-ExtraBold.ttf` and `Montserrat-ExtraBoldItalic.ttf` from [JulietaUla/Montserrat](https://github.com/JulietaUla/Montserrat/tree/master/fonts/ttf) (SIL Open Font License)
+- The static `Montserrat-Bold.ttf`, `Montserrat-ExtraBold.ttf` and `Montserrat-ExtraBoldItalic.ttf` from [JulietaUla/Montserrat](https://github.com/JulietaUla/Montserrat/tree/master/fonts/ttf) (SIL Open Font License)
 
 ```sh
-# all generated programs
-python assembly/faceplates/generate_faceplates.py --fonts path/to/montserrat/ttf
+# every faceplate
+python assembly/faceplates/generate_fills.py --fonts path/to/montserrat/ttf
 
 # only some
-python assembly/faceplates/generate_faceplates.py --fonts path/to/montserrat/ttf sampler synth
+python assembly/faceplates/generate_fills.py --fonts path/to/montserrat/ttf echo sampler
 ```
-
-The template outline, cut line, holes and stock knob and LED indicators are read from `faceplate-distortion.svg`, so keep that file next to the script.
