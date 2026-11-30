@@ -1,0 +1,81 @@
+{
+  "name": "uChameleon",
+  "owner_uuid": "3285d77cedda419ea1cf22a43caee14a",
+  "creator_uuid": "3285d77cedda419ea1cf22a43caee14a",
+  "created_at": "2026-11-30 08:21:01",
+  "updated_at": "2026-11-30 08:21:01",
+  "modifier_uuid": "3285d77cedda419ea1cf22a43caee14a",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": "{\"type\":\"DOCHEAD\",\"ticket\":2}||{\"docType\":\"BOARD\",\"client\":\"7df56131b7f8d1aa\",\"uuid\":\"feaa5f0fa6e76050\",\"updateTime\":1795799959536,\"version\":\"1795799959536\",\"editVersion\":\"4.1.105\",\"user\":{\"uuid\":\"3285d77cedda419ea1cf22a43caee14a\",\"nickname\":\"dcdalrymple\",\"username\":\"dcdalrymple\",\"avatar\":\"\"}}|\n{\"type\":\"META\",\"ticket\":1,\"id\":\"META\"}||{\"title\":\"Board1\",\"zIndex\":1}|\n{\"type\":\"DOCHEAD\",\"ticket\":717}||{\"docType\":\"CONFIG\",\"client\":\"7df56131b7f8d1aa\",\"uuid\":\"CONFIG\",\"updateTime\":1795799959536,\"version\":\"1795799959536\",\"editVersion\":\"4.1.105\",\"user\":{\"uuid\":\"3285d77cedda419ea1cf22a43caee14a\",\"nickname\":\"dcdalrymple\",\"username\":\"dcdalrymple\",\"avatar\":\"\"}}|\n{\"type\":\"META\",\"ticket\":718,\"id\":\"META\"}||{\"defaultSheet\":\"\"}",
+  "profile": {
+    "boards": {
+      "feaa5f0fa6e76050": {
+        "uuid": "feaa5f0fa6e76050",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "cfc6177d6b964ccba73a7d4fd6bafc9d": {
+        "uuid": "cfc6177d6b964ccba73a7d4fd6bafc9d",
+        "name": "Schematic1",
+        "board": "feaa5f0fa6e76050",
+        "version": "1786643638000",
+        "updateTime": 1786643638000
+      }
+    },
+    "sheets": {
+      "900182311a6540159b6a0aa85cbf2c7d": {
+        "uuid": "900182311a6540159b6a0aa85cbf2c7d",
+        "title": "Pico",
+        "schematic_uuid": "cfc6177d6b964ccba73a7d4fd6bafc9d",
+        "zIndex": 1,
+        "version": "1795800145358",
+        "updateTime": 1795800145358
+      },
+      "c01778423f9041c598b162d9da943431": {
+        "uuid": "c01778423f9041c598b162d9da943431",
+        "title": "Codec",
+        "schematic_uuid": "cfc6177d6b964ccba73a7d4fd6bafc9d",
+        "zIndex": 2,
+        "version": "1787843140000",
+        "updateTime": 1787843140000
+      },
+      "e0ddf100a254479682992af16bcd3192": {
+        "uuid": "e0ddf100a254479682992af16bcd3192",
+        "title": "Preamp",
+        "schematic_uuid": "cfc6177d6b964ccba73a7d4fd6bafc9d",
+        "zIndex": 3,
+        "version": "1786722958000",
+        "updateTime": 1786722958000
+      }
+    },
+    "pcbs": {
+      "0758e6646d5c4dd6b8f651952310bef5": {
+        "uuid": "0758e6646d5c4dd6b8f651952310bef5",
+        "title": "PCB1",
+        "board": "feaa5f0fa6e76050",
+        "zIndex": null,
+        "parent_uuid": "",
+        "version": "1795800662873",
+        "updateTime": 1795800662873
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    }
+  }
+}
