@@ -44,7 +44,7 @@ GAP = (BLANK - 3 * PLATE) / 4
 PAIRS = (
     ('distortion', 'multi'), ('echo', 'reverb'), ('pitchshift', 'vibrato'),
     ('chorus', 'flanger'), ('phaser', 'filter'), ('tremolo', 'stutter'),
-    ('sampler', 'synth'), ('default', 'blank'), ('blank', 'blank'),
+    ('sampler', 'synth'), ('default', 'blank'), ('eq', 'blank'),
 )
 
 SVG = 'http://www.w3.org/2000/svg'

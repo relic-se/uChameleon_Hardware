@@ -12,7 +12,7 @@ A 12" × 12" (304.8 mm) layout for cutting every faceplate out of one sheet of b
 | 6 | Tremolo | Stutter |
 | 7 | Sampler | Synth |
 | 8 | Default | Blank |
-| 9 | Blank | Blank |
+| 9 | EQ | Blank |
 
 The blank faceplate (`../faceplate-blank.svg`) has only the μChameleon title and the three knob range indicators.
 
