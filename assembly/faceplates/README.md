@@ -8,6 +8,7 @@ One faceplate per program in [uChameleon_CircuitPython](https://github.com/relic
 | `faceplate-fill-<program>.svg` | 86 × 86 mm print/etch file with all artwork and text outlined into a single filled path |
 | `faceplate-cut-outer.svg`, `faceplate-cut-inner.svg` | Cut lines for the faceplate outline and the control holes |
 | `faceplate-template.svg`, `faceplate-default.svg` | Blank template and generic control labels |
+| `render/faceplate-render-<program>.png` | Picture of the finished faceplate: burned basswood, cut holes and the controls in place |
 
 ## Making a faceplate
 
@@ -26,4 +27,18 @@ python assembly/faceplates/generate_fills.py
 
 # only some, with fonts that aren't installed
 python assembly/faceplates/generate_fills.py --fonts path/to/montserrat/ttf echo sampler
+```
+
+## Rendering a faceplate
+
+`generate_renders.py` turns each fill file into a picture of the finished pedal, for the website and docs: the artwork is burned into a basswood texture, the plate is cut to the 86 mm outline with the holes of `faceplate-cut-inner.svg` left transparent, and flat drawings of the controls go over the holes. The knobs are cream Davies 1510s and the toggles are MTS-102 mini switches, both drawn to size from their datasheets. Knob angles and lever directions are set at the top of the script.
+
+Run it after `generate_fills.py`. It needs Python 3, Inkscape 1.x, Pillow and NumPy, and writes `render/faceplate-render-<program>.png` at 650 px.
+
+```sh
+# every faceplate
+python assembly/faceplates/generate_renders.py
+
+# only some, at another size
+python assembly/faceplates/generate_renders.py --size 1300 echo eq
 ```
